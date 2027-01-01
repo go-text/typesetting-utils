@@ -66,6 +66,8 @@
 
     - unifont-15.1.05.otf : SIL Open Font License, Version 1.1. https://unifoundry.com/unifont/index.html
 
+    - Farsan-Regular.ttf : SIL Open Font License, 1.1 Copyright (c) 2014 Pooja Saxena (www.poojasaxena.in)
+
     - cherry-10.r.otb : Copyright (C) 2023 by camille <camille@lzr.pw>
     
 - toys/gpos, toys/gsub: Copyright 2000-2016 Adobe Systems Incorporated. All Rights Reserved.
